@@ -6,14 +6,20 @@
 <title>Urime Ditëlindja ❤️</title>
 
 <style>
-body{
+
+*{
     margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
     min-height:100vh;
-    background:linear-gradient(135deg,#ff758c,#ff7eb3);
-    text-align:center;
-    color:white;
-    font-family:Arial,sans-serif;
     overflow:hidden;
+    text-align:center;
+    font-family:Arial, sans-serif;
+    background:linear-gradient(135deg,#ff758c,#ff7eb3);
+    color:white;
 }
 
 img{
@@ -22,55 +28,46 @@ img{
     margin-top:40px;
     border-radius:25px;
     border:6px solid white;
-    box-shadow:0 0 25px rgba(255,255,255,0.7);
+    box-shadow:0 0 30px rgba(255,255,255,0.7);
 
-    animation: zoomIn 2s ease;
+    animation:zoomIn 2s ease;
+}
+
+h1{
+    margin-top:20px;
+    font-size:3rem;
+    text-shadow:0 0 15px rgba(255,255,255,.6);
+}
+
+p{
+    margin-top:15px;
+    font-size:1.4rem;
+    padding:20px;
+    max-width:800px;
+    margin-left:auto;
+    margin-right:auto;
 }
 
 @keyframes zoomIn{
 
     from{
-        transform: scale(0.2);
+        transform:scale(0.2);
         opacity:0;
     }
 
     to{
-        transform: scale(1);
+        transform:scale(1);
         opacity:1;
     }
 
-}
-    box-shadow:0 0 20px rgba(255,255,255,.5);
-}
-
-h1{
-    font-size:3rem;
-    margin-top:20px;
-}
-
-p{
-    font-size:1.4rem;
-    padding:20px;
 }
 
 .heart{
     position:fixed;
-    bottom:-50px;
     color:white;
-    animation:fly linear forwards;
+    pointer-events:none;
 }
 
-@keyframes fly{
-    from{
-        transform:translateY(0);
-        opacity:1;
-    }
-
-    to{
-        transform:translateY(-120vh);
-        opacity:0;
-    }
-}
 </style>
 </head>
 
@@ -78,11 +75,11 @@ p{
 
 <img src="foto.jpg" alt="Foto">
 
-<h1>🎂 Urime Ditlindja &lt;3 🎂</h1>
+<h1>🎂 Urime Ditëlindja ❤️ 🎂</h1>
 
 <p>
-Të uroj shëndet, lumturi dhe gjitha të mirat.
-Kalofsh një ditëlindje të mrekullueshme ❤️
+Të uroj nga zemra shumë shëndet, lumturi, dashuri dhe suksese.
+Uroj që çdo dëshirë e jotja të realizohet dhe kjo ditë të jetë e mbushur me buzëqeshje e momente të paharrueshme. ❤️
 </p>
 
 <script>
@@ -95,31 +92,8 @@ function createHeart(){
     heart.innerHTML = "❤️";
 
     heart.style.left = Math.random() * 100 + "vw";
-    heart.style.fontSize = (20 + Math.random() * 30) + "px";
-    heart.style.animationDuration = (4 + Math.random() * 4) + "s";
-
-    document.body.appendChild(heart);
-
-    setTimeout(() => {
-        heart.remove();
-    }, 8000);
-}
-
-setInterval(createHeart, 300);
-
-</script> 
-    <script>
-
-function createHeart() {
-
-    const heart = document.createElement("div");
-
-    heart.innerHTML = "❤️";
-    heart.style.position = "fixed";
-    heart.style.left = Math.random() * 100 + "vw";
     heart.style.bottom = "-50px";
     heart.style.fontSize = (20 + Math.random() * 30) + "px";
-    heart.style.pointerEvents = "none";
 
     document.body.appendChild(heart);
 
@@ -131,15 +105,17 @@ function createHeart() {
 
         heart.style.bottom = pos + "px";
 
-        if (pos > window.innerHeight) {
+        if(pos > window.innerHeight){
+
             clearInterval(move);
             heart.remove();
         }
 
-    }, 30);
+    },30);
+
 }
 
-setInterval(createHeart, 400);
+setInterval(createHeart,400);
 
 </script>
 
