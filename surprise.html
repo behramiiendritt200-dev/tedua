@@ -135,16 +135,21 @@ function createHeart(){
     document.body.appendChild(heart);
 
     let pos = -40;
+    let opacity = 1;
 
     const move = setInterval(() => {
 
         pos += 3;
-        heart.style.bottom = pos + "px";
+        opacity -= 0.005;
 
-        if(pos > window.innerHeight + 300){
+        heart.style.bottom = pos + "px";
+        heart.style.opacity = opacity;
+
+        if(opacity < 0){
 
             clearInterval(move);
             heart.remove();
+
         }
 
     },30);
