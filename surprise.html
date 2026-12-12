@@ -89,6 +89,40 @@ function createHeart(){
 
 setInterval(createHeart, 300);
 
+</script> 
+    <script>
+
+function createHeart() {
+
+    const heart = document.createElement("div");
+
+    heart.innerHTML = "❤️";
+    heart.style.position = "fixed";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.bottom = "-50px";
+    heart.style.fontSize = (20 + Math.random() * 30) + "px";
+    heart.style.pointerEvents = "none";
+
+    document.body.appendChild(heart);
+
+    let pos = -50;
+
+    const move = setInterval(() => {
+
+        pos += 3;
+
+        heart.style.bottom = pos + "px";
+
+        if (pos > window.innerHeight) {
+            clearInterval(move);
+            heart.remove();
+        }
+
+    }, 30);
+}
+
+setInterval(createHeart, 400);
+
 </script>
 
 </body>
