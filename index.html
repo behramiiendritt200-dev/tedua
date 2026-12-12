@@ -3,98 +3,93 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Urime Ditëlindjen ❤️</title>
+<title>Surprizë ❤️</title>
 
 <style>
 *{
     margin:0;
     padding:0;
     box-sizing:border-box;
-    font-family:Arial, Helvetica, sans-serif;
+    font-family:Arial, sans-serif;
 }
 
 body{
-    min-height:100vh;
-    display:flex;
-    justify-content:center;
-    align-items:center;
-    background:linear-gradient(135deg,#ff758c,#ff7eb3);
     overflow:hidden;
 }
 
-.container{
+/* Faqja e parë */
+#welcome{
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#ff416c,#ff4b2b);
+    color:white;
+    text-align:center;
+}
+
+#welcome h1{
+    font-size:3rem;
+    margin-bottom:30px;
+}
+
+#welcome button{
+    padding:15px 35px;
+    border:none;
+    border-radius:50px;
+    background:white;
+    color:#ff416c;
+    font-size:1.2rem;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+#welcome button:hover{
+    transform:scale(1.1);
+}
+
+/* Faqja e dytë */
+#birthday{
+    display:none;
+    min-height:100vh;
+    background:linear-gradient(135deg,#ff758c,#ff7eb3);
     text-align:center;
     color:white;
-    padding:20px;
+    padding-top:40px;
 }
 
 .photo{
-    width:320px;
+    width:350px;
     max-width:90%;
     border-radius:25px;
     border:6px solid white;
-    box-shadow:0 0 30px rgba(255,255,255,0.5);
-    margin-bottom:20px;
+    box-shadow:0 0 30px rgba(255,255,255,.6);
 }
 
-h1{
+.title{
     font-size:3rem;
-    text-shadow:2px 2px 10px rgba(0,0,0,.3);
-    animation: glow 2s infinite alternate;
+    margin-top:20px;
 }
 
-p{
+.message{
     font-size:1.4rem;
     margin-top:15px;
+    padding:0 20px;
 }
 
 .heart{
     position:absolute;
     color:white;
-    font-size:25px;
-    animation: float 6s linear infinite;
-}
-
-@keyframes glow{
-    from{
-        text-shadow:0 0 10px #fff;
-    }
-    to{
-        text-shadow:0 0 25px #fff,
-                     0 0 40px #ffdde1;
-    }
+    animation:float linear infinite;
 }
 
 @keyframes float{
     0%{
-        transform:translateY(100vh);
-        opacity:0;
-    }
-    20%{
+        transform:translateY(110vh);
         opacity:1;
     }
+
     100%{
-        transform:translateY(-120px);
-        opacity:0;
-    }
-}
-</style>
-</head>
-
-<body>
-
-<div class="container">
-    <img src="foto.jpg" alt="Foto Ditëlindjeje" class="photo">
-
-    <h1>🎂 Urime Ditlindja &lt;3 🎂</h1>
-
-    <p>
-        Të uroj shëndet, lumturi, fat dhe shumë momente të bukura.
-        Uroj që çdo dëshirë e jotja të bëhet realitet. ❤️
-    </p>
-</div>
-
-<script>
-for(let i=0;i<30;i++){
-    let heart=document.createElement("div");
-    heart.
+     
