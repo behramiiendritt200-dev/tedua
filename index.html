@@ -6,90 +6,31 @@
 <title>Surprizë ❤️</title>
 
 <style>
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-    font-family:Arial, sans-serif;
-}
-
 body{
-    overflow:hidden;
-}
-
-/* Faqja e parë */
-#welcome{
+    margin:0;
     height:100vh;
     display:flex;
-    flex-direction:column;
     justify-content:center;
     align-items:center;
-    background:linear-gradient(135deg,#ff416c,#ff4b2b);
-    color:white;
-    text-align:center;
+    background:#ff5f8f;
+    font-family:Arial;
 }
 
-#welcome h1{
-    font-size:3rem;
-    margin-bottom:30px;
-}
-
-#welcome button{
-    padding:15px 35px;
+button{
+    padding:20px 40px;
+    font-size:24px;
     border:none;
     border-radius:50px;
-    background:white;
-    color:#ff416c;
-    font-size:1.2rem;
-    font-weight:bold;
     cursor:pointer;
-    transition:0.3s;
 }
+</style>
+</head>
 
-#welcome button:hover{
-    transform:scale(1.1);
-}
+<body>
 
-/* Faqja e dytë */
-#birthday{
-    display:none;
-    min-height:100vh;
-    background:linear-gradient(135deg,#ff758c,#ff7eb3);
-    text-align:center;
-    color:white;
-    padding-top:40px;
-}
+<button onclick="alert('Urime Ditlindja ❤️')">
+💌 Click Here 💌
+</button>
 
-.photo{
-    width:350px;
-    max-width:90%;
-    border-radius:25px;
-    border:6px solid white;
-    box-shadow:0 0 30px rgba(255,255,255,.6);
-}
-
-.title{
-    font-size:3rem;
-    margin-top:20px;
-}
-
-.message{
-    font-size:1.4rem;
-    margin-top:15px;
-    padding:0 20px;
-}
-
-.heart{
-    position:absolute;
-    color:white;
-    animation:float linear infinite;
-}
-
-@keyframes float{
-    0%{
-        transform:translateY(110vh);
-        opacity:1;
-    }
-
-    100%{
-     
+</body>
+</html>
