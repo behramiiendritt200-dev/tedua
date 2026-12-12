@@ -20,7 +20,7 @@ body{
     font-family:Arial, sans-serif;
     background:linear-gradient(135deg,#ff758c,#ff7eb3);
     color:white;
-}
+    padding-bottom:50px;
 }
 
 img{
@@ -29,8 +29,7 @@ img{
     margin-top:40px;
     border-radius:25px;
     border:6px solid white;
-    box-shadow:0 0 30px rgba(255,255,255,0.7);
-
+    box-shadow:0 0 30px rgba(255,255,255,.7);
     animation:zoomIn 2s ease;
 }
 
@@ -38,19 +37,20 @@ h1{
     margin-top:20px;
     font-size:3rem;
     text-shadow:0 0 15px rgba(255,255,255,.6);
+    padding:0 15px;
 }
 
 p{
-    margin-top:15px;
-    font-size:1.4rem;
-    padding:20px;
+    margin-top:20px;
+    font-size:1.2rem;
+    line-height:1.8;
     max-width:800px;
     margin-left:auto;
     margin-right:auto;
+    padding:20px;
 }
 
 @keyframes zoomIn{
-
     from{
         transform:scale(0.2);
         opacity:0;
@@ -60,13 +60,14 @@ p{
         transform:scale(1);
         opacity:1;
     }
-
 }
 
 .heart{
     position:fixed;
+    bottom:-50px;
     color:white;
     pointer-events:none;
+    z-index:999;
 }
 
 </style>
@@ -76,7 +77,7 @@ p{
 
 <img src="foto.jpg" alt="Foto">
 
-<h1>Urime Ditëlindja ❤️ </h1>
+<h1>🎂 Urime Ditëlindja ❤️ 🎂</h1>
 
 <p>
 ❤️ <b>Urime ditëlindja, shpirt!</b> ❤️
@@ -107,8 +108,7 @@ function createHeart(){
     heart.innerHTML = "❤️";
 
     heart.style.left = Math.random() * 100 + "vw";
-    heart.style.bottom = "-50px";
-    heart.style.fontSize = (20 + Math.random() * 30) + "px";
+    heart.style.fontSize = (20 + Math.random() * 25) + "px";
 
     document.body.appendChild(heart);
 
@@ -117,10 +117,9 @@ function createHeart(){
     const move = setInterval(() => {
 
         pos += 3;
-
         heart.style.bottom = pos + "px";
 
-        if(pos > window.innerHeight){
+        if(pos > window.innerHeight + 200){
 
             clearInterval(move);
             heart.remove();
@@ -130,9 +129,10 @@ function createHeart(){
 
 }
 
-setInterval(createHeart,400);
+setInterval(createHeart,500);
 
 </script>
 
 </body>
 </html>
+
