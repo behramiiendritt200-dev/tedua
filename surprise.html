@@ -124,9 +124,14 @@ function createHeart() {
 setInterval(createHeart, 400);
 
 </script>
-    <audio controls autoplay loop>
+<audio id="bgmusic" controls loop>
     <source src="music.mp3" type="audio/mpeg">
 </audio>
 
+<script>
+window.onload = function() {
+    document.getElementById('bgmusic').play().catch(() => {});
+};
+</script>
 </body>
 </html>
