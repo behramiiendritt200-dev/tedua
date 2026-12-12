@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Urime Ditëlindjen ❤️</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#ff758c,#ff7eb3);
+    overflow:hidden;
+}
+
+.container{
+    text-align:center;
+    color:white;
+    padding:20px;
+}
+
+.photo{
+    width:320px;
+    max-width:90%;
+    border-radius:25px;
+    border:6px solid white;
+    box-shadow:0 0 30px rgba(255,255,255,0.5);
+    margin-bottom:20px;
+}
+
+h1{
+    font-size:3rem;
+    text-shadow:2px 2px 10px rgba(0,0,0,.3);
+    animation: glow 2s infinite alternate;
+}
+
+p{
+    font-size:1.4rem;
+    margin-top:15px;
+}
+
+.heart{
+    position:absolute;
+    color:white;
+    font-size:25px;
+    animation: float 6s linear infinite;
+}
+
+@keyframes glow{
+    from{
+        text-shadow:0 0 10px #fff;
+    }
+    to{
+        text-shadow:0 0 25px #fff,
+                     0 0 40px #ffdde1;
+    }
+}
+
+@keyframes float{
+    0%{
+        transform:translateY(100vh);
+        opacity:0;
+    }
+    20%{
+        opacity:1;
+    }
+    100%{
+        transform:translateY(-120px);
+        opacity:0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <img src="foto.jpg" alt="Foto Ditëlindjeje" class="photo">
+
+    <h1>🎂 Urime Ditlindja &lt;3 🎂</h1>
+
+    <p>
+        Të uroj shëndet, lumturi, fat dhe shumë momente të bukura.
+        Uroj që çdo dëshirë e jotja të bëhet realitet. ❤️
+    </p>
+</div>
+
+<script>
+for(let i=0;i<30;i++){
+    let heart=document.createElement("div");
+    heart.
