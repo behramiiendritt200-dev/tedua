@@ -60,7 +60,7 @@ p{
 
 <img src="foto.jpg" alt="Foto">
 
-<h1>Urime Ditëlindja ❤️ </h1>
+<h1>🎂 Urime Ditëlindja ❤️ 🎂</h1>
 
 <p>
 
@@ -72,4 +72,58 @@ Më fal që nuk jam afër teje në këtë ditë të veçantë, por shpresoj që 
 
 <br><br>
 
-Ky është vetëm një urim i vogël nga unë, por zemra ime ka shumë më 
+Ky është vetëm një urim i vogël nga unë, por zemra ime ka shumë më tepër për të thënë. Uroj që ta gëzojmë së bashku edhe shumë vite të tjera, plot lumturi, dashuri dhe kujtime të bukura.
+
+<br><br>
+
+Je personi më i vlefshëm në jetën time. I dua ata sy të bukur, atë buzëqeshje që ma zbukuron ditën dhe çdo gjë që të bën ty personin që je. Ndihem me të vërtetë me fat që të kam në jetën time.
+
+<br><br>
+
+Faleminderit për çdo moment, për çdo buzëqeshje dhe për gjithë dashurinë që më jep. Të dua më shumë se sa mund të përshkruajnë fjalët dhe dua të të kem pranë për gjithë jetën.
+
+<br><br>
+
+🎂❤️ Të uroj shëndet, lumturi, dashuri dhe realizimin e çdo dëshire. Gëzuar ditëlindjen, shpirt! ❤️🎂
+
+</p>
+
+<script>
+
+function createHeart(){
+
+    const heart = document.createElement("div");
+
+    heart.className = "heart";
+    heart.innerHTML = "❤️";
+
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.bottom = "-40px";
+    heart.style.fontSize = (20 + Math.random() * 25) + "px";
+
+    document.body.appendChild(heart);
+
+    let pos = -40;
+
+    const move = setInterval(() => {
+
+        pos += 3;
+
+        heart.style.bottom = pos + "px";
+
+        if(pos > window.innerHeight + 300){
+
+            clearInterval(move);
+            heart.remove();
+        }
+
+    },30);
+
+}
+
+setInterval(createHeart,500);
+
+</script>
+
+</body>
+</html>
