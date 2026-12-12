@@ -13,6 +13,7 @@ body{
     text-align:center;
     color:white;
     font-family:Arial,sans-serif;
+    overflow:hidden;
 }
 
 img{
@@ -21,22 +22,43 @@ img{
     margin-top:40px;
     border-radius:25px;
     border:6px solid white;
+    box-shadow:0 0 20px rgba(255,255,255,.5);
 }
 
 h1{
     font-size:3rem;
+    margin-top:20px;
 }
 
 p{
     font-size:1.4rem;
     padding:20px;
 }
+
+.heart{
+    position:fixed;
+    bottom:-50px;
+    color:white;
+    animation:fly linear forwards;
+}
+
+@keyframes fly{
+    from{
+        transform:translateY(0);
+        opacity:1;
+    }
+
+    to{
+        transform:translateY(-120vh);
+        opacity:0;
+    }
+}
 </style>
 </head>
 
 <body>
 
-<img src="foto.jpg">
+<img src="foto.jpg" alt="Foto">
 
 <h1>🎂 Urime Ditlindja &lt;3 🎂</h1>
 
@@ -44,6 +66,30 @@ p{
 Të uroj shëndet, lumturi dhe gjitha të mirat.
 Kalofsh një ditëlindje të mrekullueshme ❤️
 </p>
+
+<script>
+
+function createHeart(){
+
+    const heart = document.createElement("div");
+
+    heart.className = "heart";
+    heart.innerHTML = "❤️";
+
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize = (20 + Math.random() * 30) + "px";
+    heart.style.animationDuration = (4 + Math.random() * 4) + "s";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+        heart.remove();
+    }, 8000);
+}
+
+setInterval(createHeart, 300);
+
+</script>
 
 </body>
 </html>
