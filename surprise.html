@@ -16,55 +16,38 @@
 body{
     min-height:100vh;
     overflow-x:hidden;
-    text-align:center;
-    font-family:Arial, sans-serif;
     background:linear-gradient(135deg,#ff758c,#ff7eb3);
     color:white;
-    padding-bottom:50px;
+    text-align:center;
+    font-family:Arial,sans-serif;
+    padding-bottom:80px;
 }
 
 img{
-    width:350px;
+    width:320px;
     max-width:90%;
     margin-top:40px;
     border-radius:25px;
     border:6px solid white;
-    box-shadow:0 0 30px rgba(255,255,255,.7);
-    animation:zoomIn 2s ease;
+    box-shadow:0 0 25px rgba(255,255,255,0.6);
 }
 
 h1{
+    font-size:2.5rem;
     margin-top:20px;
-    font-size:3rem;
-    text-shadow:0 0 15px rgba(255,255,255,.6);
     padding:0 15px;
 }
 
 p{
-    margin-top:20px;
-    font-size:1.2rem;
-    line-height:1.8;
-    max-width:800px;
-    margin-left:auto;
-    margin-right:auto;
+    max-width:850px;
+    margin:20px auto;
     padding:20px;
-}
-
-@keyframes zoomIn{
-    from{
-        transform:scale(0.2);
-        opacity:0;
-    }
-
-    to{
-        transform:scale(1);
-        opacity:1;
-    }
+    font-size:1.2rem;
+    line-height:1.9;
 }
 
 .heart{
     position:fixed;
-    bottom:-50px;
     color:white;
     pointer-events:none;
     z-index:999;
@@ -80,59 +63,13 @@ p{
 <h1>🎂 Urime Ditëlindja ❤️ 🎂</h1>
 
 <p>
+
 ❤️ <b>Urime ditëlindja, shpirt!</b> ❤️
+
 <br><br>
 
 Më fal që nuk jam afër teje në këtë ditë të veçantë, por shpresoj që ditëlindjet e ardhshme t'i festojmë pranë njëri-tjetrit dhe të mos ndahemi kurrë.
+
 <br><br>
 
-Ky është vetëm një urim i vogël nga unë, por zemra ime ka shumë më tepër për të thënë. Uroj që ta gëzojmë së bashku edhe shumë vite të tjera, plot lumturi, dashuri dhe kujtime të bukura.
-<br><br>
-
-Je personi më i vlefshëm në jetën time. I dua ata sy të bukur, atë buzëqeshje që ma zbukuron ditën dhe çdo gjë që të bën ty personin që je. Ndihem me të vërtetë me fat që të kam në jetën time.
-<br><br>
-
-Faleminderit për çdo moment, për çdo buzëqeshje dhe për gjithë dashurinë që më jep. Të dua më shumë se sa mund të përshkruajnë fjalët dhe dua të të kem pranë për gjithë jetën.
-<br><br>
-
-🎂❤️ Të uroj shëndet, lumturi, dashuri dhe realizimin e çdo dëshire. Gëzuar ditëlindjen, shpirt! ❤️🎂
-</p>
-
-<script>
-
-function createHeart(){
-
-    const heart = document.createElement("div");
-
-    heart.className = "heart";
-    heart.innerHTML = "❤️";
-
-    heart.style.left = Math.random() * 100 + "vw";
-    heart.style.fontSize = (20 + Math.random() * 25) + "px";
-
-    document.body.appendChild(heart);
-
-    let pos = -50;
-
-    const move = setInterval(() => {
-
-        pos += 3;
-        heart.style.bottom = pos + "px";
-
-        if(pos > window.innerHeight + 200){
-
-            clearInterval(move);
-            heart.remove();
-        }
-
-    },30);
-
-}
-
-setInterval(createHeart,500);
-
-</script>
-
-</body>
-</html>
-
+Ky është vetëm një urim i vogël nga unë, por zemra ime ka shumë më 
