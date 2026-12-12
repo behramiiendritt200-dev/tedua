@@ -61,9 +61,22 @@ h1{
 
 <img src="foto.jpg" alt="Photo">
 
-<h1>Happy Birthday ❤️ </h1>
+<h1> Happy Birthday ❤️ </h1>
 
 <p id="typing"></p>
+
+<h2 id="finalMessage" style="
+display:none;
+margin-top:40px;
+padding:20px;
+font-size:32px;
+font-weight:bold;
+color:white;
+text-shadow:0 0 10px #fff, 0 0 20px #fff;
+animation:heartbeat 1.5s infinite;
+">
+❤️ I Love You More Than Yesterday And Less Than Tomorrow ❤️
+</h2>
 
 <script>
 
@@ -98,6 +111,11 @@ function typeWriter(){
         i++;
 
         setTimeout(typeWriter, speed);
+
+    } else {
+
+        document.getElementById("finalMessage").style.display = "block";
+
     }
 }
 
@@ -141,11 +159,13 @@ document.getElementById("finalMessage").style.display = "block";
 
 <h2 id="finalMessage" style="
 display:none;
-margin-top:30px;
+margin-top:40px;
 padding:20px;
-font-size:28px;
+font-size:32px;
+font-weight:bold;
 color:white;
-text-shadow:0 0 10px white;
+text-shadow:0 0 10px #fff, 0 0 20px #fff;
+animation:heartbeat 1.5s infinite;
 ">
 ❤️ I Love You More Than Yesterday And Less Than Tomorrow ❤️
 </h2>
